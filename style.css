@@ -1,0 +1,403 @@
+@charset "UTF-8";
+
+/* =======================================
+ * Estilos Globais
+ * ======================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f3e9;
+    color: #0a0a0a;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: url('fundo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-weight: 500;
+}
+
+/* =======================================
+ * Banner
+ * ======================================= */
+.banner {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    max-height: 25rem;
+    border-bottom-left-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+}
+
+/* =======================================
+ * Cabeçalho 
+ * ======================================= */
+.cabeçalho {
+    background-color: #8d8b8b;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+/* =======================================
+ * Menu de navegação
+ * ======================================= */
+.menu-naveg {
+    background-color: #7e8083;
+    padding: 1rem 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.menu-naveg ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.menu-naveg a {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.125rem;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.menu-naveg a:hover {
+    color: #504466;
+}
+
+/* =======================================
+ * Introdução
+ * ======================================= */
+
+/* Estilo agrupa a introdução e o vídeo */
+.intro-conteudo {
+    display: flex;
+    /* Transforma o contêiner em um Flexbox */
+    align-items: center;
+    /* Alinha os itens verticalmente ao centro */
+    gap: 20px;
+    /* Adiciona um espaço entre o texto e o vídeo */
+    flex-wrap: wrap;
+    /* Permite que os itens quebrem a linha em telas menores */
+    padding: 20px;
+}
+
+/* Estilo para a introdução */
+.introducao {
+    max-width: 48rem;
+    /* Largura maxima */
+    margin: 0 auto;
+    /* centraliza */
+    padding: 2rem 2rem;
+    /* Aumenta espaço em cima e em baixo */
+    text-align: center;
+    /* Centraliza */
+    flex: 1;
+    /* Permite que o texto ocupe o espaço disponível */
+    min-width: 300px;
+    /* Garante que o texto tenha uma largura mínima em telas pequenas */
+}
+
+.introducao h1 {
+    /* Titulo */
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+}
+
+.introducao p {
+    /* Paragrafo */
+    color: #3c3e41;
+}
+
+/* Estilo para o contêiner do vídeo */
+.video-intro {
+    flex: 1;
+    /* Permite que o vídeo ocupe o espaço disponível */
+    min-width: 500px;
+    /* Garante que o vídeo tenha uma largura mínima */
+}
+
+/* Estilo para o iframe dentro do contêiner */
+.video-intro iframe {
+    width: 100%;
+    /* Faz o vídeo preencher a largura do seu contêiner */
+    height: 315px;
+    /* Define uma altura fixa para o vídeo */
+}
+
+
+/* =======================================
+ * Formulario
+ * ======================================= */
+.main-content {
+    /* conteudo principal geral */
+    max-width: 1200px;
+    /* largura maxima */
+    margin: 0 auto;
+    /* centraliza */
+    padding: 1rem 3rem;
+    /* espaço nas laterais do quadro */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.content-card {
+    /* cria o cartão */
+    background-color: #7e8083;
+    /* cor de fundo */
+    padding: 2rem;
+    /* espaço nas laterais do quadro */
+    border-radius: 0.75rem;
+    /* arredonda as bordas*/
+    box-shadow: 0 4px 6px -1px rgba(94, 15, 15, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    /* cria sombra de profundidade */
+    margin-bottom: 2rem;
+    /* espaço a baixo */
+    text-align: center;
+    /* centraliza o conteudo */
+
+}
+
+.content-card legend {
+    /* legenda */
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    color: #0a0d11;
+    padding: 0 0.5rem;
+    margin-bottom: 1.5rem;
+    -webkit-transform: translateX(-0.5rem);
+    transform: translateX(-0.5rem);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 950;
+    /* expesura das letras*/
+    color: #151516;
+    /* cor das letras */
+    margin-bottom: 1rem;
+    /* distancia entre legenda é caixa de */
+}
+
+.form-group input,
+/* estilo do input e da seleção*/
+.form-group select {
+    padding: 0.25rem;
+    /* espaço interno altura*/
+    border: 2px solid #121213;
+    /* borda do campo*/
+    border-radius: 0.5rem;
+    /* Arredonda os cantos*/
+    outline: none;
+    /* retira contorno padrão dos navegadores*/
+    transition: border-color 0.3s;
+    /* mudança mais suave de cor de contorno*/
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    /* contorno de seleção*/
+    border-color: #575386;
+    box-shadow: 0 0 0 2px #8b87b9;
+}
+
+.form-group-grid {
+    display: grid;
+    /* itens de grade pode ser flex*/
+    grid-template-columns: repeat(1, minmax(0, 10fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* ficar um comando ao lado do outro*/
+    gap: 1rem;
+    /* distancia entre os formularios*/
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+.form-group-date-time {
+    /* para data e hora*/
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 10fr));
+    grid-template-columns: repeat(2, minmax(0, 5fr));
+    grid-template-columns: repeat(3, minmax(0, 5fr));
+    /* tres colunas de tamanhos iguais*/
+    gap: 5%;
+    /* distancia entre colunas*/
+    margin-left: 10%;
+}
+
+.form-group-peoplex {
+    width: 20%;
+    margin-left: 40%;
+    margin-right: 50%;
+
+
+}
+
+.button {
+    /* enviar*/
+    display: block;
+    width: 30%;
+    margin-left: 35%;
+    padding: 0.75rem 2rem;
+    background-color: #424244;
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 9999px;
+    box-shadow: 0 4px 6px -1px rgba(78, 64, 64, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+
+}
+
+.button:hover {
+    background-color: #575386;
+    transform: translateY(-2px);
+}
+
+/* =======================================
+ * Tabela
+ * ======================================= */
+.table-section h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    color: #161414;
+    margin-bottom: 1.5rem;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.styled-table thead tr {
+    background-color: #36393d;
+    color: #fff;
+    text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 12px 15px;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #080808;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+    background-color: #f5efef;
+}
+
+.styled-table tbody tr:last-of-type {
+    border-bottom: 2px solid #0d0d0e;
+}
+
+.styled-table tbody tr:hover {
+    background-color: #4d5555;
+    cursor: pointer;
+}
+
+/* =======================================
+ * Cardapio PDF
+ * ======================================= */
+.content-card-pdf {
+    /* cria o cartão */
+    background-color: #7e8083;
+    /* cor de fundo */
+    padding: 1rem;
+    /* espaço nas laterais do quadro */
+    border-radius: 0.75rem;
+    /* arredonda as bordas*/
+    box-shadow: 0 4px 6px -1px rgba(94, 15, 15, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    /* cria sombra de profundidade */
+    margin-bottom: 2rem;
+    /* espaço a baixo */
+    text-align: right;
+    /* centraliza o conteudo */
+}
+
+.content-card-pdf h2 {
+    /* legenda */
+    font-size: 1.875rem;
+    font-weight: 700;
+    text-align: center;
+    color: #0b0c0c;
+    padding: 0 0.5rem;
+    margin-bottom: 1.5rem;
+    -webkit-transform: translateX(-0.5rem);
+    transform: translateX(-0.5rem);
+}
+
+.content-card-pdf iframe {
+    /* doc */
+    border: none;
+    width: 100%;
+    height: 700px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* =======================================
+ * Vídeo
+ * ======================================= */
+.video-container {
+    text-align: center;
+}
+
+.video-container h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #0a0a0a;
+    margin-bottom: 1rem;
+}
+
+.video-container p {
+    color: #0b0c0c;
+    margin-bottom: 1.5rem;
+}
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.video-wrapper iframe {
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    width: 700;
+    height: 400;
+    max-width: 700px;
+}
+
+/* =======================================
+ * Rodapé
+ * ======================================= */
+.main-footer {
+    background-color: #2f3135;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+}

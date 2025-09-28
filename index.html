@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante da Patricia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Seção do Cabeçalho -->
+    <header class="cabeçalho">
+        <!-- Banner responsivo -->
+        <img class="banner" src="banner.jpg" alt="Banner do Restaurante da Patricia">
+
+        <!-- Menu de navegação -->
+        <nav class="menu-naveg">
+            <ul>
+                <li><a href="#formulario">Reserva de mesa</a></li>
+                <li><a href="#tabela">Tabela de Preços</a></li>
+                <li><a href="#cardapio">Cardapio Completo</a></li>
+                <li><a href="#video">Recetinhas</a></li>
+            </ul>
+        </nav>
+        <div class="intro-conteudo">
+            <div class="introducao">
+                <h1>Bem vindo ao melhor restaurante </h1>
+                <p>Nosso restaurante oferece o melhor da comfort food, com pratos que aquecem a alma. Desfrute de uma
+                    deliciosa macarronada clássica, um estrogonofe de frango cremoso, suculentos hambúrgueres de carne e
+                    frango, além de lasanhas e um autêntico frango teriyaki com arroz japonês. Venha provar sabores
+                    familiares e reconfortantes!</p>
+
+            </div>
+
+            <aside class="Video_intro">
+                <iframe src="Video_Restaurante.mp4"></iframe>
+
+            </aside>
+        </div>
+
+    </header>
+    <!-- Seção de Formulário de Reserva -->
+    <main class="main-content">
+        <section id="formulario" class="content-card">
+            <form class="booking-form">
+                <fieldset>
+                    <legend> Reserva de mesas</legend>
+
+                    <div class="form-group-grid">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                                <label for="telefone">Telefone:</label>
+                                <input type="tel" id="telefone" name="telefone" pattern="[0-9]{2}-[0-9]{5}-[0-9]{4}" required>
+                            </div>
+
+                        <div class="form-group-date-time">
+                            <div class="form-group">
+                                <label for="dia">Dia:</label>
+                                <input type="date" id="data" name="data" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hora">Hora:</label>
+                                <input type="time" id="hora" name="hora" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group-peoplex">
+                        <div class="form-group">
+                            <label for="quantidade">Número de Pessoas:</label>
+                            <select id="quantidade" name="quantidade" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <option value="1">1 Pessoa</option>
+                                <option value="2">2 Pessoas</option>
+                                <option value="3">3 Pessoas</option>
+                                <option value="4">4 Pessoas</option>
+                                <option value="5">5 Pessoas</option>
+                                <option value="6">6 Pessoas</option>
+                                <option value="7">7 Pessoas</option>
+                                <option value="8">8 Pessoas</option>
+                                <option value="9">9 Pessoas</option>
+                                <option value="10+">10 ou mais</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="button">Fazer Reserva</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="tabela" class="table-section">
+
+            <!-- Seção de Tabela de Preços -->
+            <h2>Tabela de Preços</h2>
+            <table class="styled-table">
+                <thead>
+                    <tr>
+                        <th>Prato</th>
+                        <th>Quantidade</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Frango Teriyaki</td>
+                        <td>Serve uma pessoa</td>
+                        <td>R$ 30,00</td>
+                    </tr>
+                    <tr>
+                        <td>Nhoque a Bolonhesa</td>
+                        <td>Serve duas pessoa</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Frango grelhado com salada </td>
+                        <td>Serve uma pessoa</td>
+                        <td>R$ 20,00</td>
+                    </tr>
+                    <tr>
+                        <td>Carne com legumes</td>
+                        <td>Serve uma pessoa</td>
+                        <td>R$ 25,00</td>
+                    </tr>
+                    <tr>
+                        <td>Strogonoff de frango</td>
+                        <td>Serve uma pessoa</td>
+                        <td>R$ 35,00</td>
+                    </tr>
+                    <tr>
+                        <td>Frango desfiado com gueroba e brocolis</td>
+                        <td>Serve uma pessoa</td>
+                        <td>R$ 30,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Seção do Cardápio (PDF) -->
+        <section id="cardapio" class="content-card-pdf">
+            <h2>Cardápio Completo</h2>
+            <iframe src="Cardápio_completo.pdf">
+            </iframe>
+        </section>
+
+        <!-- Seção de Vídeo de Receita -->
+        <section id="video" class="content-card">
+            <article class="video-container">
+                <h2>Vídeo: Receitinha</h2>
+                <p>Veja uma receita simples para fazer em casa!</p>
+                <div class="video-wrapper">
+                    <iframe width="100%" height="400"
+                        src="https://www.youtube.com/embed/qwLVaIJA4LQ?si=eU2_OWGgNWEcMj9R" title="YouTube video player"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </article>
+        </section>
+
+    </main>
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Página de restaurante. Desenvolvida como exercício da disciplina de Desenvolvimento Front-End.
+        </p>
+    </footer>
+</body>
+
+</html>
